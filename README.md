@@ -1,12 +1,12 @@
 # Sanad — dental clinic landing page with a booking form
 
-A responsive Arabic (RTL) landing page for a dental clinic, with an appointment form that validates the input and hands the booking off to WhatsApp as a ready-made message.
+![Sanad at work: the Arabic hero, the services, and the booking form validated and turned into a WhatsApp message](docs/preview.gif)
 
-![Preview](docs/preview.png)
+A responsive Arabic (RTL) landing page for a dental clinic, with an appointment form that validates the input and hands the booking off to WhatsApp as a ready-made message.
 
 **Live demo:** https://sabernasser-stack.github.io/sanad-clinic/
 
-**This is a self-built demo**, not a real clinic and not client work. The phone numbers and address are placeholders.
+**This is a self-built demo.** Sanad is not a real clinic and this is not client work: the phone numbers, the address and the prices are placeholders.
 
 ## What it demonstrates
 
