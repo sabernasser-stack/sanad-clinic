@@ -4,6 +4,8 @@ A responsive Arabic (RTL) landing page for a dental clinic, with an appointment 
 
 ![Preview](docs/preview.png)
 
+**Live demo:** https://sabernasser-stack.github.io/sanad-clinic/
+
 **This is a self-built demo**, not a real clinic and not client work. The phone numbers and address are placeholders.
 
 ## What it demonstrates
